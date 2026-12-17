@@ -1,0 +1,29 @@
+{
+  "channel": "Relic Detective 유물탐정",
+  "episode": 2,
+  "upload_date": "2026-12-18",
+  "made": "2026-12-17",
+  "status": "ready",
+  "title": "바닷물에 2천 년, 오히려 더 단단해진 돌 | 로마 콘크리트의 비밀 #shorts",
+  "topic": "로마 콘크리트 — 화산재와 바닷물의 광물 결정, 하얀 석회 알갱이의 자가 치유",
+  "duration_sec": 59.8,
+  "file_size_bytes": 87598416,
+  "video": {"codec": "h264 high", "width": 1080, "height": 1920, "fps": 30, "pix_fmt": "yuv420p", "encode": "x264 slow 2-pass 11.5Mbps"},
+  "audio": {"codec": "aac", "bitrate": "192k", "sample_rate": 48000, "channels": 2, "loudness": "loudnorm -14 LUFS target (measured about -15.4 LUFS, true peak -1.4 dBFS)"},
+  "voice": {"name": "JaeWoo LEE - Deep Documentary Narrator", "voice_id": "xln8kPxEWfkkZRLBQVJx", "model": "eleven_v4", "takes": 1},
+  "images": {"count": 5, "model": "gemini-nano-banana-3", "sizes": "A/B/D/F 1K, C 2K", "people": "none"},
+  "credits": {"speech": 225, "images": 561, "total": 786, "account_used_before": 4669, "account_used_after_estimate": 5455},
+  "music": "none (local synthesized sea ambience and low drone)",
+  "ai_label": "영상 속 장면은 AI 재연 이미지 (화면 왼쪽 위 'AI 이미지·재연' 표시, 설명에도 고지)",
+  "sources": [
+    "MIT News 2023-01-06 'Riddle solved: Why was Roman concrete so durable?' (Seymour et al., Science Advances 2023)",
+    "University of Utah news 2017-07 (Marie Jackson et al., American Mineralogist 2017)",
+    "Lawrence Berkeley National Laboratory news 2017-07-03 'New Studies of Ancient Concrete Could Teach Us to Do as the Romans Did'"
+  ],
+  "caveats": [
+    "MIT 시료는 이탈리아 내륙 유적(프리베르눔) 것으로 바다 방파제 시료가 아님 — 영상은 '로마 콘크리트의 두 번째 비밀'로만 설명",
+    "플리니우스 인용은 유타대 기사의 영어 번역을 다시 우리말로 옮긴 것",
+    "'2주 만에 메워짐'은 실험실 시료 결과"
+  ],
+  "files": ["video.mp4", "cover.png", "caption.txt", "storyboard.md", "meta.json"]
+}
