@@ -1,0 +1,31 @@
+{
+  "channel": "Relic Detective 유물탐정",
+  "episode": 3,
+  "upload_date": "2026-12-20",
+  "made": "2026-12-18",
+  "status": "ready",
+  "title": "예수의 천일까, 중세의 가짜일까? 600년 넘게 싸우는 천 | 토리노의 수의 #shorts",
+  "topic": "토리노의 수의 — 1988년 탄소연대(정설)와 반론들, 진위 판정 없이 양쪽 제시",
+  "duration_sec": 36.52,
+  "file_size_bytes": 22500714,
+  "size_limit_note": "피클 수신 한도 25MB 이하로 맞춤 (2-pass 4.7Mbps, 렌더 원본 대비 SSIM 0.991)",
+  "editor": "HyperFrames 0.10.46 (GSAP 3.15) — 프로젝트 /mnt/project-files/video-editing/edits/hist-03-shroud/",
+  "video": {"codec": "h264 high", "width": 1080, "height": 1920, "fps": 30, "pix_fmt": "yuv420p", "encode": "x264 slow 2-pass 4.7Mbps, maxrate 9M"},
+  "audio": {"codec": "aac", "bitrate": "192k", "sample_rate": 48000, "channels": 2, "loudness": "about -14.7 LUFS (+6dB, limiter -1.7 dBFS)"},
+  "voice": {"name": "JaeWoo LEE", "voice_id": "xln8kPxEWfkkZRLBQVJx", "model": "eleven_v4", "takes": 1, "speed_post": "atempo 1.06"},
+  "images": {"count": 4, "model": "gemini-nano-banana-3 (ElevenLabs)", "sizes": "A 2K, B/C/D 1K", "people": "gloved hands only, no faces"},
+  "credits": {"account_used_before": 6399, "account_used_after": 7000, "total": 601, "remaining": 25716},
+  "music": "none (numpy synthesized drone, wind, low booms)",
+  "ai_label": "화면 왼쪽 위 'AI 이미지·재연' 상시 표시, 설명에도 고지",
+  "neutrality": "진짜·가짜 단정 문장 없음, 마지막 '여러분 생각은요?'",
+  "sources": [
+    "Damon et al., Nature 337:611-615 (1989)",
+    "Rogers, Thermochimica Acta (2005); 반박 Jull & Freer-Waters (2016)",
+    "De Caro et al., Heritage 5 (2022) 860-870 (CNR IC)",
+    "Moraes, Archaeometry (2025) — LiveScience",
+    "Casabianca, Marinelli, Piana, Archaeometry (2026) — Vatican News 2026-02-10",
+    "CNA/EWTN — 교회가 진위를 공식 선언한 적 없음",
+    "Wikipedia: Shroud of Turin; Radiocarbon dating of the Shroud of Turin"
+  ],
+  "files": ["video.mp4", "cover.png", "caption.txt", "storyboard.md", "meta.json", "decisions.md"]
+}
