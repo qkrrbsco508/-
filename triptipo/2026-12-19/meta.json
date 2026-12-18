@@ -1,0 +1,27 @@
+{
+  "channel": "triptipo",
+  "date": "2026-12-19",
+  "title": "비행기에서 자리 바꿔 달라는 부탁, 해도 될까?",
+  "video": "video.mp4", "cover": "cover.png", "caption": "caption.txt", "storyboard": "storyboard.md", "decisions": "decisions.md",
+  "status": "ready (깃허브 triptipo/2026-12-19/ 푸시, 유튜브 업로드는 대표 '올려' 후)",
+  "created_by": "듀엣 (Duet Claude)",
+  "based_on": "reels/triptipo/sample-realphoto-claude/ (이미지 5장 재사용)",
+  "duration_sec": 33.87, "resolution": "1080x1920", "fps": 30,
+  "video_codec": "h264 x264 preset slow crf 18, yuv420p, faststart",
+  "audio": "aac 192k, 48kHz stereo, -14.2 LUFS",
+  "voice": "ElevenLabs ChiWoo C (xRBTYoVpYsYZeuj3j8Tc) · eleven_v4 · 1회 생성 127 크레딧 · 1.06배속",
+  "images": "샘플의 ElevenLabs nano-banana-3 실사 5장 재사용(표지 겸 1장면 + 장면 4장). 로고·글자 없음, AI 생성 인물",
+  "elevenlabs_credits": {"before_remaining": 26444, "speech": 127, "images": 0, "after_remaining_approx": 26317},
+  "elevenlabs_flow": "Xa6c4fRC3jMaYGY0KzV9",
+  "font": "Pretendard (OFL)",
+  "sources": [
+    {"name": "point.me 'Airplane Etiquette Trends in 2026' (2026-11-19)", "url": "https://www.point.me/insights/airplane-etiquette-survey/",
+     "facts": "point.me 회원 2,018명. happy to switch: 부모와 어린아이 57.2%, 가족 33.4%, 커플 28.5%, 절대 안 됨 12.1%. 최악 좌석: 화장실 옆 41.9%, 가운데 줄 가운데 38.1%. 응답자 국적은 밝히지 않음"},
+    {"name": "Stacker 재배포 (KEYT 2026-12-09)", "url": "https://keyt.com/lifestyle/travel/stacker-travel/2026/12/09/survey-airplane-etiquette-trends-in-2026/", "facts": "같은 수치"},
+    {"name": "Paddle Your Own Kanoo 2026-12-14", "url": "https://www.paddleyourownkanoo.com/2026/12/14/emirates-passenger-goes-viral-in-seat-recline-fury-who-was-in-the-wrong/",
+     "facts": "기내식 시간에 앞좌석이 등받이를 젖히자 뒷사람이 화를 냄, 12/13 X 게시물로 퍼짐, 승무원이 진정. 항공사·인물 이름은 영상에 안 넣음"},
+    {"name": "메트로서울 2023-08-07 (대한항공 안내 인용)", "url": "https://www.metroseoul.co.kr/article/20230807500288",
+     "facts": "좌석 등받이는 이착륙 및 식사 시간대를 제외하고 자유롭게 사용 가능"}
+  ],
+  "legal_check": "수치만 인용(문구 복제 없음), 항공사 로고·이름 화면에 없음, AI 생성 인물, 공식·보장 표현 없음, 출처 화면·캡션 표기"
+}
