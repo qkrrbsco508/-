@@ -1,0 +1,25 @@
+{
+  "channel": "triptipo",
+  "date": "2026-12-21",
+  "title": "육포 한 봉지 들고 일본 가면 벌금 최대 300만 엔",
+  "video": "video.mp4", "cover": "cover.png", "caption": "caption.txt", "storyboard": "storyboard.md", "decisions": "decisions.md",
+  "status": "ready (깃허브 triptipo/2026-12-21/ 푸시, 유튜브 업로드는 대표 '올려' 후)",
+  "created_by": "듀엣 (Duet Claude)",
+  "duration_sec": 27.24, "resolution": "1080x1920", "fps": 30,
+  "edit": "HyperFrames 0.10.46 + GSAP (video-editing/edits/tt-1221-jerky/), check 통과",
+  "video_codec": "h264 x264 preset slow crf 18, yuv420p, faststart",
+  "audio": "aac 192k, 48kHz stereo, -14.4 LUFS",
+  "voice": "ElevenLabs ChiWoo C (xRBTYoVpYsYZeuj3j8Tc) · eleven_v4 · 1회 생성 116 크레딧 · 문장 사이 쉼 0.18초로 줄이고 1.1배속 (원본 30.88초 → 26.7초)",
+  "images": "ElevenLabs gemini-nano-banana-3 2K 실사 4장 (A 표지 겸 첫·끝 장면, B 짐 싸기, C 선물·진공포장, D 폐기). 로고·글자 없음, AI 생성 인물",
+  "elevenlabs_credits": {"before_used": 7327, "after_used": 8055, "spent": 728, "remaining": 24661, "limit": 32716},
+  "elevenlabs_flow": "SgoGQFh8n8Sqd6YA5yjw",
+  "font": "Pretendard (OFL)",
+  "sources": [
+    {"name": "일본 농림수산성 동물검역소 한국어 안내 '고기제품 반입'", "url": "https://www.maff.go.jp/aqs/languages/bring_meat_kr.html",
+     "facts": "고기·고기제품 반입 불법, 선물·개인 소비용이라도 수출국 정부 검역증명서 없으면 반입 불가, 진공포장·가열처리도 예외 아님, 예: 육포·햄·소시지·베이컨·고기 왕만두, 3년 이하 구금형 또는 300만 엔 이하 벌금(법인 5000만 엔), 위법 반입 축산물 폐기 권한"},
+    {"name": "일본 농림수산성 동물검역소 영문 안내", "url": "https://www.maff.go.jp/aqs/english/product/import.html", "facts": "같은 내용 (custodial sentence up to 3 years or fine up to 3 million yen)"},
+    {"name": "Dimsum Daily 2026-10-24", "url": "https://www.dimsumdaily.hk/?p=647712",
+     "facts": "2026-10-15 간사이공항, 상하이발 여행자가 돼지·닭 소시지 약 22kg 반입 혐의로 오사카부경에 체포. 국적·이름은 영상에 안 넣음"}
+  ],
+  "legal_check": "규정 요약만(문구 복제 없음), 공항·항공사 로고·이름 화면에 없음, AI 생성 인물 표기, 공식·보장 표현 없음, 원화 환산 안 함, 출처 화면·캡션 표기"
+}
