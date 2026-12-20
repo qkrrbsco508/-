@@ -1,0 +1,32 @@
+{
+  "channel": "Relic Detective 유물탐정",
+  "episode": 4,
+  "series_label": "유물탐정 #4",
+  "upload_date": "2026-12-22",
+  "made": "2026-12-20",
+  "status": "ready",
+  "title": "단 9일 보려고 몇 시간 줄 섰다, 조선 최고 그림이 일본에 있는 이유 | 몽유도원도 #shorts",
+  "topic": "몽유도원도 — 2009년 고국에 머문 9일, 일본 덴리대 소장, 반출 경위는 기록 없음(약탈설·해방 뒤 매물 이야기는 설/전해짐으로만)",
+  "next_episode_teaser": "진시황 병사 8천 명의 얼굴 (12-24 예정)",
+  "duration_sec": 30.97,
+  "file_size_bytes": 22332775,
+  "size_limit_note": "피클 수신 한도 25MB 이하 (2-pass 5.6Mbps, 렌더 원본 대비 SSIM 0.991)",
+  "editor": "HyperFrames 0.10.46 (GSAP 3.15) — 프로젝트 /mnt/project-files/video-editing/edits/hist-04-mongyu/",
+  "video": {"codec": "h264 high", "width": 1080, "height": 1920, "fps": 30, "pix_fmt": "yuv420p", "encode": "x264 slow 2-pass 5.6Mbps, maxrate 9M"},
+  "audio": {"codec": "aac", "bitrate": "192k", "sample_rate": 48000, "channels": 2, "loudness": "-14.8 LUFS, true peak -1.2 dBTP"},
+  "voice": {"name": "JaeWoo LEE", "voice_id": "xln8kPxEWfkkZRLBQVJx", "model": "eleven_v4", "takes": 1, "post": "문장 끝 쉼 0.18초로 줄임(마지막 한 곳 0.36초) + atempo 1.08, 33.8초 → 28.5초"},
+  "images": {"count": 4, "model": "gemini-nano-banana-3 (ElevenLabs)", "sizes": "A 2K, B/C/D 1K", "people": "뒷모습·실루엣만"},
+  "credits": {"account_used_before": 9810, "account_used_after": 10397, "total": 587, "remaining": 22319},
+  "music": "none (numpy synthesized drone, wind, low booms)",
+  "ai_label": "화면 왼쪽 위 'AI 이미지·재연' 상시 표시, 설명에도 고지",
+  "rules_applied": [1, 2, 3, 6, 7, 10, 11, 12],
+  "sources": [
+    "한국일보 2009-09-23 '한국 박물관 개관 100주년 기념 특별전' (한국에 머무는 시간 단 9일, 10월 7일까지)",
+    "서울신문 2009-12-30 '올 한국박물관 개관 100주년 평가와 전망' (9일이란 짧은 기간)",
+    "노컷뉴스 (5~6시간 줄), korea.net (wait for hours … a few minutes)",
+    "위키백과 '몽유도원도' (1447, 사흘, 덴리 도서관 1955년경, 반출 경로 불확실·약탈설 추정)",
+    "주간경향 '문화재의 기구한 팔자' (언제 전해졌는지 알 수 없음, 일본으로 돌아가 전당포를 거쳐 덴리대)",
+    "정책브리핑 문화칼럼 고제희 2008-11-10 (1949~50년 한국에서 판로를 찾았으나 주인을 못 만나 다시 일본으로)"
+  ],
+  "files": ["video.mp4", "cover.png", "caption.txt", "storyboard.md", "meta.json", "decisions.md"]
+}
