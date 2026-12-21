@@ -3,22 +3,45 @@
   "date": "2026-12-23",
   "series": "공항 실화 #1",
   "title": "기념 영상 1개 찍었다가 두바이 공항에서 체포된 한국인",
-  "video": "video.mp4", "cover": "cover.png", "caption": "caption.txt", "storyboard": "storyboard.md", "decisions": "decisions.md",
+  "video": "video.mp4",
+  "cover": "cover.png",
+  "caption": "caption.txt",
+  "storyboard": "storyboard.md",
+  "decisions": "decisions.md",
   "status": "ready (깃허브 triptipo/2026-12-23/ 푸시, 유튜브 업로드는 대표 '올려' 후)",
   "created_by": "듀엣 (Duet Claude)",
-  "duration_sec": 28.89, "resolution": "1080x1920", "fps": 30, "size_mb": 13.1,
-  "edit": "HyperFrames 0.10.46 + GSAP (video-editing/edits/tt-1223-dubai/), check 통과",
+  "duration_sec": 26.6,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "size_mb": 14.6,
+  "edit": "HyperFrames 0.10.46 + GSAP (video-editing/edits/tt-1223-dubai/, src/build_v4.py), check 통과",
   "video_codec": "h264 x264 preset slow crf 18, yuv420p, faststart",
   "audio": "aac 192k, 48kHz stereo, -14.5 LUFS",
-  "voice": "ElevenLabs ChiWoo C (xRBTYoVpYsYZeuj3j8Tc) · eleven_v4 · 1회 생성 112 크레딧 · 쉼 0.18초로 줄이고 1.08배속 (30.64초 → 26.47초)",
-  "images": "ElevenLabs gemini-nano-banana-3 실사 4장 (A 2K 표지 겸 첫·끝 장면, B 보안검색대 촬영 1K, C 영상 삭제 1K, D 호텔 방 셀카 웃음 컷 1K). 로고·글자·휘장 없음, AI 생성 인물",
-  "elevenlabs_credits": {"before_used": 10900, "spent": 571, "remaining_approx": 21245, "limit": 32716},
+  "voice": "ElevenLabs ChiWoo C · eleven_v4 · 1회 생성 · 1.08배속, 웃음 컷 문장 삭제(26.5초 → 24.2초)",
+  "images": "커버·첫·판정·끝 장면 = 대표 나노바나나 이미지(잡지 글자 인페인트 제거, 공항 간판 흐림). B 보안검색대 촬영·C 영상 삭제 = ElevenLabs nano-banana-3 1K. 웃음 컷 없음",
+  "elevenlabs_credits": {
+    "spent_total_this_video": 1591,
+    "remaining": 20378,
+    "limit": 32716
+  },
   "elevenlabs_flow": "Z0qbacddhIu4mtGt9xJC",
   "font": "Pretendard (OFL)",
   "sources": [
-    {"name": "헤럴드K 2026-03-06", "url": "https://www.heraldk.com/article/2026030616330029352", "facts": "3월 5일(현지) 두바이국제공항, 출국 앞둔 한국인 관광객이 기념 동영상 촬영하다 공항경찰에 체포, 총영사관이 경찰청에 사과·영상 삭제·재발 방지 약속 후 훈방. 총영사관: 위반 시 고액 벌금·구금·징역·추방·재입국 금지, 벌금형이면 납부 전 출국금지"},
-    {"name": "뉴스1 2026-03-06", "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6093089", "facts": "사과 및 재발 방지 약속 끝에 훈방, 총영사관 '공항 등 주요 시설 촬영 시 처벌 대상'"},
-    {"name": "아시아경제(영문) 2026-03-07", "url": "https://view.asiae.co.kr/en/article/2026030711233061150", "facts": "같은 내용, 기념 영상, 영상 삭제·재발 방지 약속 후 경고와 함께 석방"}
+    {
+      "name": "헤럴드K 2026-03-06",
+      "url": "https://www.heraldk.com/article/2026030616330029352",
+      "facts": "3월 5일(현지) 두바이국제공항, 출국 앞둔 한국인 관광객이 기념 동영상 촬영하다 공항경찰에 체포, 총영사관이 경찰청에 사과·영상 삭제·재발 방지 약속 후 훈방. 총영사관: 위반 시 고액 벌금·구금·징역·추방·재입국 금지, 벌금형이면 납부 전 출국금지"
+    },
+    {
+      "name": "뉴스1 2026-03-06",
+      "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6093089",
+      "facts": "사과 및 재발 방지 약속 끝에 훈방, 총영사관 '공항 등 주요 시설 촬영 시 처벌 대상'"
+    },
+    {
+      "name": "아시아경제(영문) 2026-03-07",
+      "url": "https://view.asiae.co.kr/en/article/2026030711233061150",
+      "facts": "같은 내용, 기념 영상, 영상 삭제·재발 방지 약속 후 경고와 함께 석방"
+    }
   ],
   "legal_check": "보도 사실만, 당사자 나이·성별·이름·얼굴 없음, AI 재연 표시, 기사 사진·방송 화면 사용 없음, 공항·경찰·항공사 로고 없음, 처벌은 총영사관 표현만(숫자 없음), 웃음 컷은 당사자와 무관한 가상 인물"
 }
