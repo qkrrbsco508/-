@@ -1,0 +1,35 @@
+{
+  "channel": "triptipo",
+  "date": "2026-12-29",
+  "series": "모르면 내는 돈 #3",
+  "title": "일본에서 산 잼 1병, 공항에서 버린 이유",
+  "video": "video.mp4",
+  "cover": "cover.png",
+  "caption": "caption.txt",
+  "status": "ready (깃허브 triptipo/2026-12-29/ 푸시, 업로드는 대표 '올려' 후). 올리기 전날 액체 규정 재확인",
+  "created_by": "듀엣 (Duet Claude)",
+  "duration_sec": 28.5,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "size_mb": 15.0,
+  "edit": "HyperFrames 0.10.46 + GSAP (video-editing/edits/tt-1229-liquid/)",
+  "voice": "ChiWoo C · eleven_v4 · 1회 · 1.15배속",
+  "characters": "여자 고정 인물(대표 두바이 사진 참고+특징 고정), 남자 고정 인물 첫 등장(_character/male_main.jpg)",
+  "elevenlabs_credits": {
+    "spent_total_this_video": 1184,
+    "account_remaining_after": 14644
+  },
+  "elevenlabs_flow": "ZvMGnewmyDSXUFWIIyPG",
+  "sources": [
+    {
+      "name": "나리타공항 국제선 액체물 반입 제한",
+      "url": "https://www.narita-airport.jp/ja/airportguide/security/liquid/",
+      "facts": "100ml(g) 넘는 용기 반입 금지(용기 기준), 1L 지퍼 봉투 1인 1개, 된장·절임·병조림·통조림·요구르트·젤리, 검색장에서 포기, 위탁은 가능"
+    },
+    {
+      "name": "JAL OnTrip 액체 취급 음식",
+      "url": "https://www.jal.co.jp/ja-jp/ontrip/_ct/17724484.html",
+      "facts": "100ml 넘는 용기에 100ml 이하만 있어도 불가, 잼·꿀·푸딩·요구르트·젤리·된장 등"
+    }
+  ]
+}
