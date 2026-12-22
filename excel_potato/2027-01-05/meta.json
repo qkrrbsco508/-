@@ -1,0 +1,43 @@
+{
+ "channel": "excel_potato",
+ "instagram_handle": "@excel_potato",
+ "date": "2027-01-05",
+ "episode": "사장님 vs 알바 #8 · 엑셀 시연형 #7",
+ "title": "일요일 10시간, 2배는 딱 2시간? 8시간까지 1.5배, 넘는 시간만 2배",
+ "format": "시연형 — 크몽 16탄 패키지 실제 파일 시연",
+ "source": "duet",
+ "video": "video.mp4",
+ "cover": "cover.png",
+ "caption": "caption.txt",
+ "demo_file": "크몽 16탄 / 05_급여_자동계산/05-02_2027_급여대장_4대보험_소득세_통합.xlsx (급여대장)",
+ "spec": {
+  "resolution": "1080x1920",
+  "fps": 60,
+  "duration_sec": 29.6,
+  "size_bytes": 10480066,
+  "audio": "aac 192k 48kHz, -15.7 LUFS, peak -1.0 dBFS"
+ },
+ "voice": {
+  "provider": "ElevenLabs",
+  "voice_id": "FIuuCS62YwS9XKoQzTbD",
+  "model": "eleven_v4",
+  "generations": 1,
+  "credits": 131
+ },
+ "numbers": {
+  "휴일 8시간": "128,400원 (×1.5)",
+  "+초과 2시간": "171,200원 (초과분 ×2)",
+  "5인 미만": "107,000원 (×1.0, 화면엔 숫자 없음)"
+ },
+ "ai_content": "손 타이핑 장면 1.45초 AI 생성 — 업로드 시 AI 생성 콘텐츠 표시",
+ "end_card_next": "월급에서 떼는 돈, 얼마? (01-07 주제 미정 — 바꾸려면 끝 카드 수정)",
+ "sources": [
+  "근로기준법 제56조 제2항 (2018 개정)",
+  "근로기준법 제11조·시행령 별표 1"
+ ],
+ "check_before_upload": [
+  "5인 미만 근로기준법 확대 적용 논의",
+  "근로시간·휴일 제도 개정 여부"
+ ],
+ "created_by": "듀엣"
+}
