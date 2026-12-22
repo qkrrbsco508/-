@@ -1,0 +1,48 @@
+{
+  "channel": "triptipo",
+  "date": "2026-12-25",
+  "series": "모르면 내는 돈 #1",
+  "title": "로밍 안 한 여행자, 5일에 5만5천 원 내는 이유",
+  "video": "video.mp4",
+  "cover": "cover.png",
+  "caption": "caption.txt",
+  "status": "ready (깃허브 triptipo/2026-12-25/ 푸시, 유튜브 업로드는 대표 '올려' 후). 올리기 전날 통신사 요금 재확인",
+  "created_by": "듀엣 (Duet Claude)",
+  "duration_sec": 28.9,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "size_mb": 14.7,
+  "edit": "HyperFrames 0.10.46 + GSAP (video-editing/edits/tt-1225-roaming/)",
+  "video_codec": "h264 x264 slow crf 18",
+  "audio": "aac 192k 48kHz, -14.3 LUFS",
+  "voice": "ElevenLabs ChiWoo C · eleven_v4 · 1회 · 1.15배속",
+  "images": "nano-banana-3 고정 인물(두바이 표지 얼굴 참고) A 2K, B·C 1K",
+  "elevenlabs_credits": {
+    "spent_total_this_video": 1195,
+    "remaining_after": 17647
+  },
+  "elevenlabs_flow": "uXN7UXm7qpR7mqDYh7tJ",
+  "sources": [
+    {
+      "name": "T world 자동안심 T로밍",
+      "url": "https://m.tworld.co.kr/product/roaming/info/secure-troaming",
+      "facts": "미가입 데이터 하루 최대 5,000원, 음성 하루 3분 무료·30분까지 최대 10,000원"
+    },
+    {
+      "name": "T world FAQ",
+      "url": "https://m.tworld.co.kr/customer/faq/view?faq_Id=1606010222",
+      "facts": "0.5KB당 0.275원"
+    },
+    {
+      "name": "KT 로밍 정리(KT 공식 12-14 기준)",
+      "url": "https://saily.com/ko/blog/kt-roaming/",
+      "facts": "미가입 0.5KB당 0.275원, 하루 최대 11,000원 — 올리기 전 KT 공식 재확인"
+    },
+    {
+      "name": "KT 로밍 공지 2017",
+      "url": "https://globalroaming.kt.com/news/view?idx=105&gp=8&sp=1",
+      "facts": "일 상한 1만1천 원 신설"
+    }
+  ],
+  "recheck_before_upload": "KT·LGU+ 공식 페이지에서 미가입 데이터 하루 상한 재확인"
+}
