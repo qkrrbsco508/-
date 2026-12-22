@@ -1,0 +1,10 @@
+{"channel":"excel_potato","instagram_handle":"@excel_potato","date":"2027-01-01","episode":"사장님 vs 직원 #6 · 엑셀 시연형 #5",
+ "title":"토요일 8시간, 52시간에 빠진다? 주 52 + 토 8 = 60시간","format":"시연형 — 크몽 16탄 패키지 실제 파일 시연","source":"duet",
+ "video":"video.mp4","cover":"cover.png","caption":"caption.txt",
+ "demo_file":"크몽 16탄 / 05_급여_자동계산/05-01_근로자_명부_근태_주휴수당_계산기.xlsx (주별_근태)",
+ "spec":{"resolution":"1080x1920","fps":60,"duration_sec":28.8,"size_bytes":10959412,"audio":"aac 192k 48kHz, -15.4 LUFS, peak -1.2 dBFS"},
+ "voice":{"provider":"ElevenLabs","voice_id":"FIuuCS62YwS9XKoQzTbD","model":"eleven_v4","generations":1,"credits":131},
+ "numbers":{"연장 12":"총 52시간, 적정","휴일 8 추가":"총 60시간, 초과(주 52시간)"},
+ "ai_content":"손 타이핑 장면 1.45초 AI 생성 — 업로드 시 AI 생성 콘텐츠 표시",
+ "sources":["근로기준법 제2조 제1항 제7호, 제50조·제53조","고용노동부 2018 개정 근로기준법 안내(1주 최대 52시간, 개정 전 68시간, 규모별 시행일)","뉴시스 2025-12-30 노사정 합의(52시간 한도 변경 제외)"],
+ "check_before_upload":["근로시간 제도(52시간·연장근로 단위) 개정 여부"],"created_by":"듀엣"}
