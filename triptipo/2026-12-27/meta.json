@@ -1,0 +1,34 @@
+{
+  "channel": "triptipo",
+  "date": "2026-12-27",
+  "series": "모르면 내는 돈 #2",
+  "title": "교토 숙박세 최대 10배, 방값 말고 또 내는 돈",
+  "video": "video.mp4",
+  "cover": "cover.png",
+  "caption": "caption.txt",
+  "status": "ready (깃허브 triptipo/2026-12-27/ 푸시, 업로드는 대표 '올려' 후). 올리기 전날 교토시 세율 재확인",
+  "created_by": "듀엣 (Duet Claude)",
+  "duration_sec": 29.5,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "size_mb": 16.8,
+  "edit": "HyperFrames 0.10.46 + GSAP (video-editing/edits/tt-1227-kyoto/)",
+  "voice": "ChiWoo C · eleven_v4 · 1회 · 1.2배속",
+  "elevenlabs_credits": {
+    "spent_total_this_video": 1199,
+    "account_remaining_after": 16195
+  },
+  "elevenlabs_flow": "23jcFGvDQ0HgfPMYuA6H",
+  "sources": [
+    {
+      "name": "교토시 숙박세 안내",
+      "url": "https://www.city.kyoto.lg.jp/gyozai/page/0000236942.html",
+      "facts": "2026-03-01 시행 세율 5구간, 모든 숙박자, 수학여행 면제, 객실료+서비스료 기준, 숙박시설에 납부"
+    },
+    {
+      "name": "교토시 관광협회 세율 변경 안내",
+      "url": "https://kyoto.travel/ko/news/tax-change",
+      "facts": "변경 전 최고 1,000엔 → 변경 후 10,000엔"
+    }
+  ]
+}
