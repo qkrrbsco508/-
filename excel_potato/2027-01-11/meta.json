@@ -1,0 +1,44 @@
+{
+ "channel": "excel_potato",
+ "instagram_handle": "@excel_potato",
+ "date": "2027-01-11",
+ "episode": "신입 vs 부장님 #11 · 엑셀 시연형 #10",
+ "title": "회식 3시간, 야근수당 4만 8천 원?",
+ "format": "시연형 — 크몽 16탄 패키지 실제 파일 시연",
+ "source": "duet",
+ "video": "video.mp4",
+ "cover": "cover.png",
+ "caption": "caption.txt",
+ "demo_file": "크몽 16탄 / 05_급여_자동계산/05-03_임금명세서_자동발급기.xlsx (임금명세서)",
+ "spec": {
+  "resolution": "1080x1920",
+  "fps": 60,
+  "duration_sec": 28.0,
+  "size_bytes": 13340339,
+  "audio": "aac 192k 48kHz, -14.7 LUFS, peak -1.1 dBFS"
+ },
+ "voice": {
+  "provider": "ElevenLabs",
+  "voice_id": "FIuuCS62YwS9XKoQzTbD",
+  "model": "eleven_v4",
+  "generations": 1,
+  "credits": 115
+ },
+ "numbers": {
+  "연장 3시간 (D9=3)": "C17 48,150원 = 10,700 × 1.5 × 3",
+  "친목 회식 (D9=0)": "C17 0원, 산출 방법 칸 '연장근로 없음'"
+ },
+ "ai_content": "손 타이핑 장면 약 1초 AI 생성 — 업로드 시 AI 생성 콘텐츠 표시",
+ "end_card_next": "\"교육 기간은 무급이야\" 맞아? (01-13 주제 미정, 바꾸려면 build.py에 새 문구를 넣고 다시 뽑기)",
+ "sources": [
+  "고용노동부 「개정 근로기준법 이해하기」 2018-06 (회식·워크숍 판단 기준)",
+  "고용노동부 근로시간 안내 (moel.go.kr)",
+  "근로기준법 제50조·제56조 (국가법령정보센터, 2026-12-10 시행본)"
+ ],
+ "check_before_upload": [
+  "크몽 16탄 승인 여부 (끝 카드가 프로필 링크를 안내함)",
+  "근로기준법·행정해석 바뀐 것 없는지",
+  "2027년 최저시급 10,700원 그대로인지"
+ ],
+ "created_by": "듀엣"
+}
