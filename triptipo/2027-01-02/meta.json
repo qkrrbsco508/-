@@ -1,0 +1,45 @@
+{
+  "channel": "triptipo",
+  "date": "2027-01-02",
+  "series": "여행 논란 #2",
+  "title": "호텔 조식 빵 하나 챙겼다가 도둑 소리 듣는다고?",
+  "video": "video.mp4",
+  "cover": "cover.png",
+  "caption": "caption.txt",
+  "status": "ready (깃허브 triptipo/2027-01-02/ 푸시, 업로드는 대표 '올려' 후). 올리기 전날 규정·금액 재확인",
+  "created_by": "듀엣 (Duet Claude)",
+  "made_on": "2026-12-23",
+  "duration_sec": 28.2,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "size_mb": 20.3,
+  "edit": "HyperFrames 0.10.46 + GSAP + living-photo (video-editing/edits/tt-0102-bread/)",
+  "voice": "ChiWoo C · eleven_v4 · 1회 · 1.1배속",
+  "characters": "여자 고정 인물 + 남자 고정 인물(male_main)",
+  "elevenlabs_credits": {
+    "spent_total_this_video": 1342
+  },
+  "elevenlabs_flow": "4C1fIFgDg9VBHBu1yFxh",
+  "sources": [
+    {
+      "name": "일본 호텔 공식 FAQ",
+      "url": "https://www.sn-hotels.com/ygh/faq/",
+      "facts": "위생 관리상 조식·석식 반출 사양"
+    },
+    {
+      "name": "일본 호텔 공식 글",
+      "url": "https://www.utsunomiya-grandhotel.co.jp/viking/",
+      "facts": "많은 호텔이 반출 금지, 무단 반출은 절도죄 가능성"
+    },
+    {
+      "name": "변호사 해설(마이도나 뉴스)",
+      "url": "https://maidonanews.jp/article/15735451",
+      "facts": "허락 없이 가져가면 절도 가능성, 허락받으면 문제없음"
+    },
+    {
+      "name": "스위스 호텔협회 지역 회장 인터뷰",
+      "url": "https://www.travelnews.ch/english-corner/25473-can-i-take-provisions-from-the-breakfast-buffet-in-the-hotel.html",
+      "facts": "정중히 물으면 작은 간식은 거의 허락"
+    }
+  ]
+}

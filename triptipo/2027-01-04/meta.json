@@ -1,0 +1,35 @@
+{
+  "channel": "triptipo",
+  "date": "2027-01-04",
+  "series": "여행 논란 #3",
+  "title": "기내 가방 딱 1kg 넘었다고 7만5천 원을 내라고?",
+  "video": "video.mp4",
+  "cover": "cover.png",
+  "caption": "caption.txt",
+  "status": "ready (깃허브 triptipo/2027-01-04/ 푸시, 업로드는 대표 '올려' 후). 올리기 전날 요금 재확인",
+  "ad": "캐리어 저울 [광고] 쿠팡 파트너스 — 올릴 때 유료 광고 포함 표시 켜기, 캡션 문구 유지",
+  "created_by": "듀엣 (Duet Claude)",
+  "made_on": "2026-12-23",
+  "duration_sec": 28.05,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "size_mb": 17.7,
+  "edit": "HyperFrames 0.10.46 + GSAP + living-photo (video-editing/edits/tt-0104-1kg/)",
+  "voice": "ChiWoo C · eleven_v4 · 1회 · 1.1배속",
+  "characters": "여자 고정 인물(face_main 참고)",
+  "elevenlabs_credits": {
+    "spent_total_this_video": 1184
+  },
+  "elevenlabs_flow": "F7cVilmrwy0AcU74LLqM",
+  "sources": [
+    {
+      "name": "제주항공 기내 수하물 안내·초과 수하물 요금표 (2026-12-23 홈페이지에서 확인)",
+      "url": "https://www.jejuair.net",
+      "facts": "휴대수하물+개인소지품(면세품 포함) 합산 10kg, 한국→일본 무료 수하물 없는 운임 최초 15kg 온라인 40,000원 / 공항 75,000원"
+    },
+    {
+      "name": "트리니티항공 안내",
+      "facts": "기내 수하물 총 10kg, 초과 시 탑승구에서 별도 요금"
+    }
+  ]
+}

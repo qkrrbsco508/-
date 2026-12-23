@@ -1,0 +1,34 @@
+{
+  "channel": "triptipo",
+  "date": "2026-12-31",
+  "series": "여행 논란 #1",
+  "title": "등받이 끝까지 젖힌 앞사람, 규정 위반일까?",
+  "video": "video.mp4",
+  "cover": "cover.png",
+  "caption": "caption.txt",
+  "status": "ready (깃허브 triptipo/2026-12-31/ 푸시, 업로드는 대표 '올려' 후). 올리기 전날 규정·금액 재확인",
+  "created_by": "듀엣 (Duet Claude)",
+  "made_on": "2026-12-23",
+  "duration_sec": 28.65,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "size_mb": 21.5,
+  "edit": "HyperFrames 0.10.46 + GSAP + living-photo (video-editing/edits/tt-1231-recline/)",
+  "voice": "ChiWoo C · eleven_v4 · 1회 · 1.1배속",
+  "characters": "여자 고정 인물(face_main 참고)",
+  "elevenlabs_credits": {
+    "spent_total_this_video": 1592
+  },
+  "elevenlabs_flow": "bkyCqPs9gOF5mLAtezXy",
+  "sources": [
+    {
+      "name": "대한항공 뉴스룸 기내 에티켓 (2023-08-07)",
+      "url": "https://news.koreanair.com",
+      "facts": "등받이는 이착륙·식사 시간 제외 자유롭게 사용, 갑자기 젖히면 부딪힐 수 있음"
+    },
+    {
+      "name": "미국 연방항공규정 14 CFR 121.311(e)",
+      "facts": "이착륙 때 등받이를 세워야 함"
+    }
+  ]
+}
