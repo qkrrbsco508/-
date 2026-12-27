@@ -2,22 +2,21 @@
   "channel": "triptipo",
   "date": "2026-12-29",
   "series": "모르면 내는 돈 #3",
-  "title": "일본에서 산 잼 1병, 공항에서 버린 이유",
+  "title": "일본에서 산 잼 1병, 공항에서 버려지는 이유",
   "video": "video.mp4",
   "cover": "cover.png",
   "caption": "caption.txt",
-  "status": "ready (깃허브 triptipo/2026-12-29/ 푸시, 업로드는 대표 '올려' 후). 올리기 전날 액체 규정 재확인",
+  "status": "ready (원래 폼 새 완성본, 2026-12-27 교체). 업로드는 대표 '올려' 후. 올리기 전날 액체 규정 재확인",
   "created_by": "듀엣 (Duet Claude)",
-  "duration_sec": 28.5,
+  "duration_sec": 28.2,
   "resolution": "1080x1920",
   "fps": 30,
-  "size_mb": 21.5,
-  "edit": "HyperFrames 0.10.46 + GSAP (video-editing/edits/tt-1229-liquid/)",
-  "voice": "ChiWoo C · eleven_v4 · 1회 · 1.15배속",
-  "characters": "여자 고정 인물(대표 두바이 사진 참고+특징 고정), 남자 고정 인물 첫 등장(_character/male_main.jpg)",
+  "size_mb": 6.1,
+  "edit": "HyperFrames 0.10.46 + GSAP (video-editing/edits/tt-1229-liquid-orig/, 공용 틀 _tt_origform/)",
+  "voice": "ChiWoo C · eleven_v4 · 12-22에 만든 것 재사용",
   "elevenlabs_credits": {
     "spent_total_this_video": 1184,
-    "account_remaining_after": 14644
+    "spent_for_this_version": 0
   },
   "elevenlabs_flow": "ZvMGnewmyDSXUFWIIyPG",
   "sources": [
@@ -31,5 +30,6 @@
       "url": "https://www.jal.co.jp/ja-jp/ontrip/_ct/17724484.html",
       "facts": "100ml 넘는 용기에 100ml 이하만 있어도 불가, 잼·꿀·푸딩·요구르트·젤리·된장 등"
     }
-  ]
+  ],
+  "form": "원래 폼: 검은 띠 두 줄 제목 고정 + 남색 바탕 + 코드로 그린 카드·그림, 사람 없음 (2026-12-27)"
 }
